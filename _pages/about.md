@@ -24,7 +24,7 @@ I am a first-year PhD candidate at the HKUST NLP Group, Hong Kong University of 
 - **Research Intern**, Shanghai AI Lab, June 2023 - December 2023
   - Advisor: Prof. Yu Cheng
 
-## Skills
+## Research Interests and Skills
 
 - Natural Language Processing
 - Machine Learning
